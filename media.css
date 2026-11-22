@@ -1,4 +1,9 @@
+/* ================================
+   MD Screens (768px - 1024px)
+================================ */
+
 @media screen and (min-width: 768px) and (max-width: 1024px) {
+  /* Sidebar */
   .sidebar {
     width: 98px;
     padding: 15px 10px;
@@ -17,21 +22,15 @@
     padding: 15px 10px;
   }
 
-  .nav-item span {
-    display: none;
-  }
-
-  .quick-actions h3 {
+  .nav-item span,
+  .quick-actions h3,
+  .action-item span {
     display: none;
   }
 
   .action-item {
     justify-content: center;
     padding: 10px 0;
-  }
-
-  .action-item span {
-    display: none;
   }
 
   .action-icon {
@@ -43,7 +42,106 @@
     width: 65px;
     height: 65px;
   }
+
+  /* Top Header */
+  .top-header {
+    width: calc(100% - 138px);
+    margin: 20px 118px 20px 20px;
+    padding: 20px;
+  }
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .top-header,
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .transactions-card {
+    max-height: 750px;
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+
+  .transactions-table {
+    min-width: 650px;
+  }
+
+  /* Scrollbar */
+  .transactions-card::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .transactions-card::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+
+  .transactions-card::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  /* Header elements */
+  .header-right,
+  .header-left {
+    gap: 12px;
+  }
+
+  .header-logo {
+    gap: 10px;
+  }
+
+  .logo-text h1 {
+    font-size: 25px;
+  }
+
+  .logo-text p {
+    font-size: 12px;
+  }
+
+  .profile-card {
+    padding: 7px;
+    gap: 7px;
+  }
+
+  .profile-card img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .profile-info h3 {
+    font-size: 12px;
+  }
+
+  .profile-info p {
+    font-size: 10px;
+  }
+
+  .header-btn {
+    width: 42px;
+    height: 42px;
+  }
 }
+
+/* ================================
+   Mobile Screens (max 767px)
+================================ */
 
 @media screen and (max-width: 767px) {
   .sidebar {
@@ -52,112 +150,187 @@
 
   .main-content {
     margin-right: 0;
+    width: 100%;
   }
 
-  @media screen and (max-width: 600px) {
-    .finance-dashboard{display: flex;flex-direction: column;margin: auto;}
-    .cards-container {
-      display: flex;
-      flex-direction: column;
-      margin: auto;
-    }
-.dashboard-bottom{display: flex;flex-direction: column;margin: auto;}.transactions-card {
+  .top-header,
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .transactions-card {
     max-height: 750px;
     overflow-y: auto;
     overflow-x: auto;
-}
+  }
 
-.transactions-card::-webkit-scrollbar {
+  .transactions-table {
+    min-width: 650px;
+  }
+
+  /* Scrollbar */
+  .transactions-card::-webkit-scrollbar {
     width: 6px;
-}
+  }
 
-.transactions-card::-webkit-scrollbar-thumb {
+  .transactions-card::-webkit-scrollbar-thumb {
     background: #cbd5e1;
     border-radius: 10px;
-}
+  }
 
-.transactions-card::-webkit-scrollbar-track {
+  .transactions-card::-webkit-scrollbar-track {
     background: transparent;
+  }
 }
 
+/* ================================
+   Small Mobile (max 600px)
+================================ */
 
+@media screen and (max-width: 768px) {
+  .top-header {
+    display: grid;
+    direction: ltr;
 
+    grid-template-columns: 1fr auto auto;
+    grid-template-rows: 1fr 50px 50px;
+    grid-template-areas:
+      "logo logo logo"
+      "profile notification search"
+      "status status status";
 
-    .top-header {
-      display: grid;
-      grid-template-columns: 1fr 50px 50px;
-      grid-template-areas:
-        "logo logo logo"
-        "profile notification search"
-        "status status status";
+    gap: 15px;
+    width: 95%;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 20px;
+  }
 
-      gap: 15px;
-      width: 95%;
-      margin: 20px auto;
-      padding: 16px;
-      border-radius: 18px;
-    }
+  .header-right,
+  .header-left {
+    display: contents;
+  }
 
-    .header-right,
-    .header-left {
-      display: contents;
-    }
+  /* Logo - Top Right */
+  .header-logo {
+    grid-area: logo;
+    justify-self: end;
+    direction: rtl;
+    gap: 12px;
+  }
 
-    .header-logo {
-      grid-area: logo;
-      justify-self: start;
-      gap: 12px;
-    }
+  .logo-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+  }
 
-    .logo-icon {
-      width: 45px;
-      height: 45px;
-      border-radius: 14px;
-      font-size: 19px;
-    }
+  .logo-text h1 {
+    font-size: 28px;
+  }
 
-    .logo-text h1 {
-      font-size: 25px;
-    }
+  .logo-text p {
+    font-size: 14px;
+  }
 
-    .logo-text p {
-      font-size: 12px;
-      margin-top: 3px;
-    }
+  /* Profile - Bottom Left */
+  .profile-card {
+    grid-area: profile;
+    justify-self: start;
+    direction: rtl;
+    padding: 8px;
+    border-radius: 15px;
+  }
 
-    .profile-card {
-      grid-area: profile;
-      justify-self: start;
-      padding: 5px;
-      border-radius: 12px;
-    }
+  .profile-card img {
+    width: 48px;
+    height: 48px;
+  }
 
-    .profile-card img {
-      width: 38px;
-      height: 38px;
-    }
+  .profile-info {
+    display: none;
+  }
 
-    .profile-info {
-      display: none;
-    }
+  /* Notification - Right Side */
+  .notification-btn {
+    grid-area: notification;
+  }
 
-    .notification-btn {
-      grid-area: notification;
-    }
+  /* Search - Far Right */
+  .header-left > .header-btn:last-child {
+    grid-area: search;
+  }
 
-    .header-btn {
-      width: 40px;
-      height: 40px;
-      font-size: 17px;
-    }
+  .header-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
 
-    .online-status {
-      grid-area: status;
-      width: 100%;
-      box-sizing: border-box;
-      justify-content: center;
-      padding: 10px;
-      font-size: 13px;
-    }
+  /* Online Status - Full Width */
+  .online-status {
+    grid-area: status;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 10px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .top-header,
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .cards-container,
+  .dashboard-bottom,
+  .finance-dashboard {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .transactions-card {
+    max-height: 750px;
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+
+  .transactions-table {
+    min-width: 650px;
+  }
+
+  /* Scrollbar */
+  .transactions-card::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .transactions-card::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+
+  .transactions-card::-webkit-scrollbar-track {
+    background: transparent;
   }
 }

@@ -160,23 +160,26 @@ body {
   border-radius: 12px;
 }
 
+
 .top-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  direction: rtl;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: rtl;
 
-  width: 80%;
-  margin: 30px auto;
-  margin-right: 300px;
-  padding: 30px;
-  box-sizing: border-box;
+    width: calc(95% - 270px);
 
-  background: #f8fafc;
-  border: 1px solid #e5e7eb;
-  border-radius: 22px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    margin: 30px 315px 0 auto;
+
+    padding: 30px;
+    box-sizing: border-box;
+
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 22px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
+
 
 .header-right {
   display: flex;
@@ -296,8 +299,9 @@ body {
 }
 .cards-container {
   width: 80%;
-  margin: 30px auto;
-  margin-right: 300px;
+    width: calc(95% - 270px);
+
+    margin: 30px 315px 0 auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
@@ -335,8 +339,9 @@ body {
 }
 
 .dashboard-bottom {
-  width: 80%;
-  margin: 30px 300px 30px 0;
+ width: calc(95% - 270px);
+
+    margin: 30px 315px 0 auto;
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 15px;
@@ -651,8 +656,9 @@ body {
 
 /* Main Layout */
 .finance-dashboard {
-  width: 80%;
-  margin: 30px 300px 30px 0;
+ width: calc(95% - 270px);
+
+    margin: 30px 315px 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
